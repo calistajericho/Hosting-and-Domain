@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hosting & Domain</title>
+    <link rel="stylesheet" href="style.css"> </head>
+<body>
+
+    <header class="header">
+        <h1>Penjelasan Tentang Domain & Hosting</h1>
+        <p>Calista & Jericho</p>
+    </header>
+
+    <main class="container">
+        <article class="artikel">
+            <h2>Penjelasan Domain</h2>
+            <p>Domain adalah alamat atau nama yang menjadi identitas website atau komputer agar bisa lebih mudah diakses oleh pengguna. Untuk website, nama domain biasanya diakhiri oleh ekstensi seperti .com atau .net.
+Tanpa nama ini, Anda harus mengetikkan serangkaian angka yang disebut IP address di kolom alamat browser setiap kali akan mengunjungi sebuah website. Tentu saja ini akan sangat merepotkan, karena ada jutaan website di dunia ini dengan IP address yang berbeda-beda.</p>       
+            <div class="artikel-source">
+                *Source:* <a href="URL_SUMBER_1" target="_blank">Baca Selengkapnya di Sini</a>
+            </div>
+        </article>
+
+        <hr> <article class="artikel">
+            <h2>Penjelasan Ekstasi Domain Dan Jenis Jenisnya</h2>
+            <p>Isi artikel kedua akan membahas topik yang berbeda. Kita bisa menyesuaikan panjang teks sesuai kebutuhan. Penting untuk selalu mencantumkan sumber.</p>
+            <p>Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
+            <div class="artikel-source">
+                *Source:* <a href="URL_SUMBER_2" target="_blank">Lihat Sumber Asli</a>
+            </div>
+        </article>
+<hr> <article class="artikel">
+            <h2>Penjelasan Ekstasi Domain Dan Jenis Jenisnya</h2>
+            <p>Isi artikel kedua akan membahas topik yang berbeda. Kita bisa menyesuaikan panjang teks sesuai kebutuhan. Penting untuk selalu mencantumkan sumber.</p>
+            <p>Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
+            <div class="artikel-source">
+                *Source:* <a href="URL_SUMBER_2" target="_blank">Lihat Sumber Asli</a>
+            </div>
+        </article>
+<hr> <article class="artikel">
+            <h2>Penjelasan Ekstasi Domain Dan Jenis Jenisnya</h2>
+            <p>Isi artikel kedua akan membahas topik yang berbeda. Kita bisa menyesuaikan panjang teks sesuai kebutuhan. Penting untuk selalu mencantumkan sumber.</p>
+            <p>Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
+            <div class="artikel-source">
+                *Source:* <a href="URL_SUMBER_2" target="_blank">Lihat Sumber Asli</a>
+            </div>
+        </article>
+
+    </main>
+
+    <footer class="footer">
+        <p>&copy; 2024 Website Artikel Sederhana. Hak Cipta Dilindungi.</p>
+    </footer>
+
+</body>
+</html>
